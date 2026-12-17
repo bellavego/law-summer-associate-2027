@@ -1,20 +1,21 @@
 # 1L and 2L Summer Associate Programs (Summer 2027)
 
-**231 open roles at 46 employers** · updated December 16, 2026
+**254 open roles at 51 employers** · updated December 17, 2026
 
 1L and 2L summer associate and law student programs posted on law firms' and legal employers' own career sites.
 
 Every row is read from the employer's own careers site, not a repost aggregator, and tagged by class year and the experience the posting asks for. This list is generated from [BellAveGo](https://www.bellavego.com?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027), a finance and law job board. ⭐ Star the repo to keep it handy.
 
-**Most openings right now:** Morrison Foerster (26), Greenberg Traurig (22), Barnes and Thornburg (21), DLA Piper (14), Alston and Bird (13), Perkins Coie (12), Quinn Emanuel (9), Paul Weiss (8)
+**Most openings right now:** Morrison Foerster (26), Greenberg Traurig (22), Barnes and Thornburg (21), Baker Donelson (17), DLA Piper (14), Alston and Bird (13), Perkins Coie (12), Quinn Emanuel (9)
 
 Want an email the day a firm you're targeting posts? [Set up alerts on BellAveGo](https://www.bellavego.com/internships/2l-summer-associate?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027).
 
 | Firm | Role | Location | Experience / class | Posted |
 |---|---|---|---|---|
-| [Fragomen](https://www.bellavego.com/firms/fragomen?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027) | Summer Law Clerk (1L) | US-Silicon Valley | 1L | 2026-12-15 |
-| [Fragomen](https://www.bellavego.com/firms/fragomen?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027) | Summer Associate | US-Silicon Valley | Intern | 2026-12-15 |
-| [Fragomen](https://www.bellavego.com/firms/fragomen?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027) | Summer Associate | US-Washington DC | Intern | 2026-12-15 |
+| [Fragomen](https://www.bellavego.com/firms/fragomen?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027) | Summer Associate | US-Silicon Valley | Intern | 2026-12-17 |
+| [Quintairos Prieto](https://www.bellavego.com/firms/quintairos-prieto?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027) | Summer Law Clerk Program | Reno | 0-2 yrs | 2026-12-17 |
+| [Fragomen](https://www.bellavego.com/firms/fragomen?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027) | Summer Law Clerk (1L) | US-Silicon Valley | 1L | 2026-12-16 |
+| [Fragomen](https://www.bellavego.com/firms/fragomen?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027) | Summer Associate | US-Washington DC | Intern | 2026-12-16 |
 | Southern Poverty Law Center | Intern, Justice, Equity, Diversity & Inclusion - JEDI (Summer 2027) | Atlanta +more | 2027 Summer Intern | 2026-12-14 |
 | [DLA Piper](https://www.bellavego.com/firms/dla-piper?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027) | Entry-Level Investment Funds Associate (3L Hire) | Chicago | 3L | 2026-12-11 |
 | [Jackson Lewis](https://www.bellavego.com/firms/jackson-lewis/2l-summer-associate?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027) | 2027 Summer Associate | US - OH - Cincinnati | 2L | 2026-12-11 |
@@ -42,6 +43,7 @@ Want an email the day a firm you're targeting posts? [Set up alerts on BellAveGo
 | [Greenberg Traurig](https://www.bellavego.com/firms/greenberg-traurig/2l-summer-associate?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027) | 2028 Summer Associate - 2L (class of 2029) - DAL | Dallas | 2L | 2026-12-03 |
 | [Greenberg Traurig](https://www.bellavego.com/firms/greenberg-traurig/2l-summer-associate?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027) | 2028 Summer Associate - 2L (class of 2029) - SV | Silicon Valley | 2L | 2026-12-03 |
 | [Greenberg Traurig](https://www.bellavego.com/firms/greenberg-traurig/2l-summer-associate?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027) | 2028 Summer Associate - 2L (class of 2029) - SF | San Francisco | 2L | 2026-12-03 |
+| [Greenberg Traurig](https://www.bellavego.com/firms/greenberg-traurig/2l-summer-associate?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027) | 2028 Litigation Summer Associate - 2L (class of 2029) - Boston | Boston | 2L | 2026-12-02 |
 | [Raymond James](https://www.bellavego.com/firms/raymond-james?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027) | 2027 TriState Capital - Legal Summer Associate - Pittsburgh, PA | PA - Pittsburgh - 301 Grant St Fl 27 | 2L | 2026-12-02 |
 | [Greenberg Traurig](https://www.bellavego.com/firms/greenberg-traurig/2l-summer-associate?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027) | 2028 Summer Associate - 2L (class of 2029) - PHIL | Philadelphia | 2L | 2026-12-02 |
 | [Greenberg Traurig](https://www.bellavego.com/firms/greenberg-traurig/2l-summer-associate?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027) | 2028 Summer Associate - 2L (Class of 2029) - WPB | West Palm Beach | 2L | 2026-12-02 |
@@ -66,7 +68,6 @@ Want an email the day a firm you're targeting posts? [Set up alerts on BellAveGo
 | [Barnes and Thornburg](https://www.bellavego.com/firms/barnes-and-thornburg/2l-summer-associate?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027) | 2L Summer Associate | Los Angeles | 2L | 2026-12-01 |
 | [Barnes and Thornburg](https://www.bellavego.com/firms/barnes-and-thornburg/2l-summer-associate?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027) | 2L Summer Associate | Philadelphia | 2L | 2026-12-01 |
 | [Barnes and Thornburg](https://www.bellavego.com/firms/barnes-and-thornburg/2l-summer-associate?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027) | 2L Summer Associate | Washington | 2L | 2026-12-01 |
-| [Greenberg Traurig](https://www.bellavego.com/firms/greenberg-traurig/2l-summer-associate?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027) | 2028 Litigation Summer Associate - 2L (class of 2029) - Boston | Boston | 2L | 2026-12-01 |
 | [Greenberg Traurig](https://www.bellavego.com/firms/greenberg-traurig/2l-summer-associate?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027) | 2028 Transactional Summer Associate - 2L (class of 2029) - Boston | Boston | 2L | 2026-12-01 |
 | [Greenberg Traurig](https://www.bellavego.com/firms/greenberg-traurig/2l-summer-associate?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027) | 2028 Summer Associate - 2L (class of 2029) - Los Angeles | Los Angeles | 2L | 2026-12-01 |
 | [Greenberg Traurig](https://www.bellavego.com/firms/greenberg-traurig/2l-summer-associate?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027) | 2028 Summer Associate - 2L (class of 2029) - Orange County | Orange County | 2L | 2026-12-01 |
@@ -80,6 +81,7 @@ Want an email the day a firm you're targeting posts? [Set up alerts on BellAveGo
 | [Greenberg Traurig](https://www.bellavego.com/firms/greenberg-traurig/2l-summer-associate?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027) | 2028 Summer Program - 2L CLASS OF 2029 (FTL Government Law & Policy) | Fort Lauderdale | 2L | 2026-12-01 |
 | [Greenberg Traurig](https://www.bellavego.com/firms/greenberg-traurig/2l-summer-associate?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027) | 2028 Summer Program - 2L CLASS OF 2029 (FTL Litigation) | Fort Lauderdale | 2L | 2026-12-01 |
 | [Greenberg Traurig](https://www.bellavego.com/firms/greenberg-traurig/2l-summer-associate?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027) | 2028 Summer Program - 2L CLASS OF 2029 (FTL Real Estate) | Fort Lauderdale | 2L | 2026-12-01 |
+| [Burr and Forman](https://www.bellavego.com/firms/burr-and-forman?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027) | 2027 Pre-Law Intern | Atlanta | 2027 Summer Intern | 2026-11-30 |
 | [Clifford Chance](https://www.bellavego.com/firms/clifford-chance/1l-summer?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027) | 2027 Houston 1L Summer Law Clerk and Chris Morvillo Scholarship | Houston | 1L | 2026-11-27 |
 | [Clifford Chance](https://www.bellavego.com/firms/clifford-chance/2l-summer-associate?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027) | 2028 Washington, DC 2L Summer Law Clerk | Washington | 2L | 2026-11-27 |
 | [Clifford Chance](https://www.bellavego.com/firms/clifford-chance/1l-summer?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027) | 2027 Washington, DC 1L Chris Morvillo Scholarship | Washington | 1L | 2026-11-27 |
@@ -89,19 +91,20 @@ Want an email the day a firm you're targeting posts? [Set up alerts on BellAveGo
 | [Morgan and Morgan](https://www.bellavego.com/firms/morgan-and-morgan?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027) | Join the Summer Associate Mailing List | United States | Intern | 2026-11-25 |
 | [Morgan and Morgan](https://www.bellavego.com/firms/morgan-and-morgan/2l-summer-associate?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027) | TAP Summer Associate (Summer 2027) | United States | 2L | 2026-11-25 |
 | [Paul Weiss](https://www.bellavego.com/firms/paul-weiss/2l-summer-associate?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027) | Silicon Valley - 2028 2L Summer Associate Application | Silicon Valley | 2L | 2026-11-25 |
+| [Burr and Forman](https://www.bellavego.com/firms/burr-and-forman?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027) | 2027 1L Summer Law Clerk | Birmingham | 1L | 2026-11-23 |
 | [Winstead](https://www.bellavego.com/firms/winstead?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027) | IP Litigation 2L Summer Associate- Austin or Dallas | Dallas | 2L | 2026-11-18 |
-| [Perkins Coie](https://www.bellavego.com/firms/perkins-coie/1l-summer?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027) | 2027 1L Summer Associate (Dual Summer) - Seattle | Seattle | 1L | 2026-11-16 |
-| [Perkins Coie](https://www.bellavego.com/firms/perkins-coie/1l-summer?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027) | 2027 1L Summer Associate (Dual Summer) - Portland | Portland | 1L | 2026-11-16 |
-| [Perkins Coie](https://www.bellavego.com/firms/perkins-coie/1l-summer?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027) | 2027 1L Summer Associate (Dual Summer) - San Francisco | San Francisco | 1L | 2026-11-16 |
-| [Perkins Coie](https://www.bellavego.com/firms/perkins-coie/1l-summer?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027) | 2027 1L Summer Associate (Dual Summer) - Palo Alto | Palo Alto | 1L | 2026-11-16 |
-| [Perkins Coie](https://www.bellavego.com/firms/perkins-coie/1l-summer?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027) | 2027 1L Summer Associate (Dual Summer) - Phoenix | Phoenix | 1L | 2026-11-16 |
-| [Perkins Coie](https://www.bellavego.com/firms/perkins-coie/2l-summer-associate?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027) | 2028 2L Summer Associate - New York | New York | 2L | 2026-11-16 |
-| [Perkins Coie](https://www.bellavego.com/firms/perkins-coie/2l-summer-associate?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027) | 2028 2L Summer Associate - Phoenix | Phoenix | 2L | 2026-11-16 |
-| [Perkins Coie](https://www.bellavego.com/firms/perkins-coie/1l-summer?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027) | 2027 1L Summer Associate (Dual Summer) - Los Angeles | Los Angeles | 1L | 2026-11-16 |
-| [Perkins Coie](https://www.bellavego.com/firms/perkins-coie/1l-summer?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027) | 2027 1L Summer Associate (Dual Summer) - New York | New York | 1L | 2026-11-16 |
-| [Perkins Coie](https://www.bellavego.com/firms/perkins-coie/2l-summer-associate?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027) | 2028 2L Summer Associate - Los Angeles | Los Angeles | 2L | 2026-11-16 |
-| [Perkins Coie](https://www.bellavego.com/firms/perkins-coie/1l-summer?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027) | 2027 1L Summer Associate (Dual Summer) - Chicago | Chicago | 1L | 2026-11-16 |
-| [Perkins Coie](https://www.bellavego.com/firms/perkins-coie/2l-summer-associate?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027) | 2027 2L Summer Associate - Los Angeles | Los Angeles | 2L | 2026-11-16 |
+| [Perkins Coie](https://www.bellavego.com/firms/perkins-coie/1l-summer?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027) | 2027 1L Summer Associate (Dual Summer) - Seattle | Seattle | 1L | 2026-11-17 |
+| [Perkins Coie](https://www.bellavego.com/firms/perkins-coie/1l-summer?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027) | 2027 1L Summer Associate (Dual Summer) - Portland | Portland | 1L | 2026-11-17 |
+| [Perkins Coie](https://www.bellavego.com/firms/perkins-coie/1l-summer?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027) | 2027 1L Summer Associate (Dual Summer) - San Francisco | San Francisco | 1L | 2026-11-17 |
+| [Perkins Coie](https://www.bellavego.com/firms/perkins-coie/1l-summer?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027) | 2027 1L Summer Associate (Dual Summer) - Palo Alto | Palo Alto | 1L | 2026-11-17 |
+| [Perkins Coie](https://www.bellavego.com/firms/perkins-coie/1l-summer?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027) | 2027 1L Summer Associate (Dual Summer) - Phoenix | Phoenix | 1L | 2026-11-17 |
+| [Perkins Coie](https://www.bellavego.com/firms/perkins-coie/2l-summer-associate?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027) | 2028 2L Summer Associate - New York | New York | 2L | 2026-11-17 |
+| [Perkins Coie](https://www.bellavego.com/firms/perkins-coie/2l-summer-associate?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027) | 2028 2L Summer Associate - Phoenix | Phoenix | 2L | 2026-11-17 |
+| [Perkins Coie](https://www.bellavego.com/firms/perkins-coie/1l-summer?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027) | 2027 1L Summer Associate (Dual Summer) - Los Angeles | Los Angeles | 1L | 2026-11-17 |
+| [Perkins Coie](https://www.bellavego.com/firms/perkins-coie/1l-summer?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027) | 2027 1L Summer Associate (Dual Summer) - New York | New York | 1L | 2026-11-17 |
+| [Perkins Coie](https://www.bellavego.com/firms/perkins-coie/2l-summer-associate?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027) | 2028 2L Summer Associate - Los Angeles | Los Angeles | 2L | 2026-11-17 |
+| [Perkins Coie](https://www.bellavego.com/firms/perkins-coie/1l-summer?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027) | 2027 1L Summer Associate (Dual Summer) - Chicago | Chicago | 1L | 2026-11-17 |
+| [Perkins Coie](https://www.bellavego.com/firms/perkins-coie/2l-summer-associate?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027) | 2027 2L Summer Associate - Los Angeles | Los Angeles | 2L | 2026-11-17 |
 | [Federal Reserve Bank of New York](https://www.bellavego.com/firms/federal-reserve-bank-of-new-york/2027-summer?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027) | 2027 Intern - PhD Dissertation Fellow | Dallas | 2027 Summer Intern | 2026-11-16 |
 | [Federal Reserve Bank of New York](https://www.bellavego.com/firms/federal-reserve-bank-of-new-york/2027-summer?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027) | Federal Reserve Summer Business 2027 Internship | Richmond | 2027 Summer Intern | 2026-11-16 |
 | [Federal Reserve Bank of New York](https://www.bellavego.com/firms/federal-reserve-bank-of-new-york/2027-summer?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027) | Federal Reserve Summer Technical 2027 Internship | Richmond | 2027 Summer Intern | 2026-11-16 |
@@ -118,6 +121,8 @@ Want an email the day a firm you're targeting posts? [Set up alerts on BellAveGo
 | [Katten](https://www.bellavego.com/firms/katten/1l-summer?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027) | 2027 1L/2028 2L Summer Associate (Charlotte) | Charlotte | 1L | 2026-11-09 |
 | [Katten](https://www.bellavego.com/firms/katten/1l-summer?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027) | 2027 1L/2028 2L Summer Associate (Washington, DC) | Washington | 1L | 2026-11-09 |
 | [Bond Schoeneck](https://www.bellavego.com/firms/bond-schoeneck?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027) | 2027 M. Catherine Richardson 1L Clerkship Program | Albany | 1L | 2026-11-09 |
+| [Shumaker Loop](https://www.bellavego.com/firms/shumaker-loop/1l-summer?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027) | Summer Associate (1L) | Toledo | 1L | 2026-11-06 |
+| [Shumaker Loop](https://www.bellavego.com/firms/shumaker-loop/1l-summer?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027) | Summer Associate (1L) | Columbus | 1L | 2026-11-06 |
 | [Taft Stettinius](https://www.bellavego.com/firms/taft-stettinius?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027) | 2027 Summer Associate - Minneapolis | Minneapolis | 1L | 2026-11-05 |
 | Marshall Gerstein | 2028 Summer Associate Program - Applications Open to 1L Students | Chicago | 1L | 2026-11-05 |
 | [Skadden](https://www.bellavego.com/firms/skadden/2l-summer-associate?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027) | 2028 Summer Associate Program - New York | New York | 2L | 2026-11-02 |
@@ -186,6 +191,22 @@ Want an email the day a firm you're targeting posts? [Set up alerts on BellAveGo
 | [Alston and Bird](https://www.bellavego.com/firms/alston-and-bird/2l-summer-associate?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027) | 2027 & 2028 Summer Associate - Raleigh | Raleigh | 2L | 2026-11-01 |
 | Wolf Greenfield | 2027/2028 1L Fellowship Program | Boston | 1L | 2026-11-01 |
 | Wolf Greenfield | 2028 2L Summer Associate Program | Boston | 2L | 2026-11-01 |
+| [Baker Donelson](https://www.bellavego.com/firms/baker-donelson/1l-summer?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027) | 2027 Atlanta 1L Summer Associate | Atlanta | 1L | 2026-11-01 |
+| [Baker Donelson](https://www.bellavego.com/firms/baker-donelson/1l-summer?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027) | 2027 Baltimore 1L Summer Associate | Baltimore | 1L | 2026-11-01 |
+| [Baker Donelson](https://www.bellavego.com/firms/baker-donelson/1l-summer?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027) | 2027 Birmingham 1L Summer Associate | Birmingham | 1L | 2026-11-01 |
+| [Baker Donelson](https://www.bellavego.com/firms/baker-donelson/1l-summer?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027) | 2027 Charleston 1L Summer Associate | Charleston | 1L | 2026-11-01 |
+| [Baker Donelson](https://www.bellavego.com/firms/baker-donelson/1l-summer?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027) | 2027 Charlotte 1L Summer Associate | Charlotte | 1L | 2026-11-01 |
+| [Baker Donelson](https://www.bellavego.com/firms/baker-donelson/1l-summer?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027) | 2027 Chattanooga 1L Summer Associate | Chattanooga | 1L | 2026-11-01 |
+| [Baker Donelson](https://www.bellavego.com/firms/baker-donelson/1l-summer?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027) | 2027 Fort Lauderdale 1L Summer Associate | Fort Lauderdale | 1L | 2026-11-01 |
+| [Baker Donelson](https://www.bellavego.com/firms/baker-donelson/1l-summer?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027) | 2027 Jackson 1L Summer Associate | Jackson | 1L | 2026-11-01 |
+| [Baker Donelson](https://www.bellavego.com/firms/baker-donelson/1l-summer?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027) | 2027 Knoxville 1L Summer Associate | Knoxville | 1L | 2026-11-01 |
+| [Baker Donelson](https://www.bellavego.com/firms/baker-donelson/1l-summer?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027) | 2027 Memphis 1L Summer Associate | Memphis | 1L | 2026-11-01 |
+| [Baker Donelson](https://www.bellavego.com/firms/baker-donelson/1l-summer?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027) | 2027 Nashville 1L Summer Associate | Nashville | 1L | 2026-11-01 |
+| [Baker Donelson](https://www.bellavego.com/firms/baker-donelson/1l-summer?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027) | 2027 New Orleans 1L Summer Associate | New Orleans | 1L | 2026-11-01 |
+| [Baker Donelson](https://www.bellavego.com/firms/baker-donelson/1l-summer?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027) | 2027 Orlando 1L Summer Associate | Orlando | 1L | 2026-11-01 |
+| [Baker Donelson](https://www.bellavego.com/firms/baker-donelson/1l-summer?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027) | 2027 Princeton 1L Summer Associate | Princeton | 1L | 2026-11-01 |
+| [Baker Donelson](https://www.bellavego.com/firms/baker-donelson/1l-summer?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027) | 2027 Raleigh 1L Summer Associate | Raleigh | 1L | 2026-11-01 |
+| [Baker Donelson](https://www.bellavego.com/firms/baker-donelson/1l-summer?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027) | 2027 Winston-Salem 1L Summer Associate | Winston-Salem | 1L | 2026-11-01 |
 | [Ice Miller](https://www.bellavego.com/firms/ice-miller/1l-summer?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027) | 2027 1L + 2028 2L Cleveland Summer Associate | Cleveland | 1L | 2026-10-30 |
 | [Ice Miller](https://www.bellavego.com/firms/ice-miller/1l-summer?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027) | 2027 1L + 2028 2L Columbus Summer Associate | Columbus | 1L | 2026-10-30 |
 | [Ice Miller](https://www.bellavego.com/firms/ice-miller/1l-summer?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027) | 2027 1L + 2028 2L Indianapolis Summer Associate | Indianapolis | 1L | 2026-10-30 |
@@ -242,7 +263,9 @@ Want an email the day a firm you're targeting posts? [Set up alerts on BellAveGo
 | Dickinson Wright | 2L Summer Associate 2028 | Columbus | 2L | 2026-08-18 |
 | [Ice Miller](https://www.bellavego.com/firms/ice-miller/2l-summer-associate?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027) | 2027 2L New York Summer Associate | New York City | 2L | 2026-08-15 |
 | [Gordon Rees](https://www.bellavego.com/firms/gordon-rees?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027) | 2027 Summer Associate | Chicago | 2L | 2026-08-04 |
+| [Baker Donelson](https://www.bellavego.com/firms/baker-donelson?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027) | Evergreen / Summer Associate 2+Years | Memphis | Intern | 2026-06-08 |
 | [Sullivan and Cromwell](https://www.bellavego.com/firms/sullivan-and-cromwell?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027) | 3L Applications: Fall 2027 | Washington | 3L | 2026-06-02 |
+| [GrayRobinson](https://www.bellavego.com/firms/grayrobinson?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027) | Summer Associate | Boca Raton | Intern | 2026-04-29 |
 
 ## How this list works
 
