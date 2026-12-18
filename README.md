@@ -1,6 +1,6 @@
 # 1L and 2L Summer Associate Programs (Summer 2027)
 
-**253 open roles at 52 employers** · updated December 17, 2026
+**253 open roles at 52 employers** · updated December 18, 2026
 
 1L and 2L summer associate and law student programs posted on law firms' and legal employers' own career sites.
 
@@ -295,6 +295,11 @@ Want an email the day a firm you're targeting posts? [Set up alerts on BellAveGo
 - [California Law Jobs](../../../california-law-jobs)
 - [Texas Law Jobs](../../../texas-law-jobs)
 - [Washington DC Law Jobs](../../../dc-law-jobs)
+- [Private Equity Jobs](../../../private-equity-jobs)
+- [Private Credit and Direct Lending Jobs](../../../private-credit-jobs)
+- [Sales and Trading Jobs](../../../sales-and-trading-jobs)
+- [In-House Legal and General Counsel Jobs](../../../in-house-legal-jobs)
+- [Entry-Level Legal Jobs](../../../entry-level-legal-jobs)
 - [Chicago Law Jobs](../../../chicago-law-jobs)
 
 ---
