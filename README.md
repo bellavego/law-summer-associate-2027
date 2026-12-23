@@ -1,6 +1,6 @@
 # 1L and 2L Summer Associate Programs (Summer 2027)
 
-**343 open roles at 81 employers** · updated December 22, 2026
+**343 open roles at 81 employers** · updated December 23, 2026
 
 1L and 2L summer associate and law student programs posted on law firms' and legal employers' own career sites.
 
