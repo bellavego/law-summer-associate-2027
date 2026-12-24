@@ -1,6 +1,6 @@
 # 1L and 2L Summer Associate Programs (Summer 2027)
 
-**347 open roles at 82 employers** · updated December 23, 2026
+**347 open roles at 82 employers** · updated December 24, 2026
 
 1L and 2L summer associate and law student programs posted on law firms' and legal employers' own career sites.
 
@@ -8,7 +8,7 @@ Every row is read from the employer's own careers site, not a repost aggregator,
 
 **Most openings right now:** Morrison Foerster (26), Greenberg Traurig (23), Barnes and Thornburg (21), Baker Donelson (15), DLA Piper (14), Alston and Bird (13), Fragomen (12), Pillsbury (12)
 
-**16 of these were posted in the last 3 days.** They show as *New: members* below: members see the firm and apply link the day a role posts, while the first applications are still being read. [Try it free for 7 days](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027).
+**10 of these were posted in the last 3 days.** They show as *New: members* below: members see the firm and apply link the day a role posts, while the first applications are still being read. [Try it free for 7 days](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027).
 
 **Get the new roles that fit you by email, up to twice a day:** [start a 7-day free trial](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027), then $17 a month. Card needed; cancel before day 7 and you pay nothing.
 
@@ -40,12 +40,12 @@ Dates are the ones employers state in their own postings; most state none. [All 
 | *Members only* | Summer Associate - 1L (Huntsville, AL) | Huntsville | 1L | 2026-12-22 | [New: members](https://www.bellavego.com/sign-up?for=1l-summer/law-student-programs&utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027) |
 | *Members only* | Summer Associate - 1L (Birmingham, AL) | Birmingham | 1L | 2026-12-22 | [New: members](https://www.bellavego.com/sign-up?for=1l-summer/law-student-programs&utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027) |
 | *Members only* | 1L Clerk, Summer Clerkship Program | Boston | 1L | 2026-12-22 | [New: members](https://www.bellavego.com/sign-up?for=1l-summer/law-student-programs&utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027) |
-| *Members only* | Summer 2027 Education & Workplace Justice Intern (Law Student) | Washington | 2027 Summer Intern | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?for=2027-summer/law-student-programs&utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027) |
-| *Members only* | 2028 2L Summer Law Clerk - Northern Virginia | Northern Virginia | 2L | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?for=2l-summer-associate/law-student-programs&utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027) |
-| *Members only* | 2026 1L Summer Associate Lew Rose Scholarship | See posting | 1L | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?for=1l-summer/law-student-programs&utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027) |
-| *Members only* | 2026 2L Summer Associate Lew Rose Scholarship - New Jersey | See posting | 2L | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?for=2l-summer-associate/law-student-programs&utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027) |
-| *Members only* | 2026 2L Summer Associate Lew Rose Scholarship - New York | See posting | 2L | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?for=2l-summer-associate/law-student-programs&utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027) |
-| *Members only* | 3L Candidates | See posting | 3L | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?for=law-student-programs&utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027) |
+| National Womens Law Center | Summer 2027 Education & Workplace Justice Intern (Law Student) | Washington | 2027 Summer Intern | 2026-12-21 | [Apply](https://www.bellavego.com/jobs/national-womens-law-center-summer-2027-education-workplace-justice-intern-law-student-08928ed?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027) |
+| [Pillsbury](https://www.bellavego.com/firms/pillsbury/2l-summer-associate?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027) | 2028 2L Summer Law Clerk - Northern Virginia | Northern Virginia | 2L | 2026-12-21 | [Apply](https://www.bellavego.com/jobs/pillsbury-2028-2l-summer-law-clerk-northern-virginia-bde2009?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027) |
+| [Kelley Drye](https://www.bellavego.com/firms/kelley-drye?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027) | 2026 1L Summer Associate Lew Rose Scholarship | See posting | 1L | 2026-12-21 | [Apply](https://www.bellavego.com/jobs/kelley-drye-2026-1l-summer-associate-lew-rose-scholarship-f21237e?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027) |
+| [Kelley Drye](https://www.bellavego.com/firms/kelley-drye?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027) | 2026 2L Summer Associate Lew Rose Scholarship - New Jersey | See posting | 2L | 2026-12-21 | [Apply](https://www.bellavego.com/jobs/kelley-drye-2026-2l-summer-associate-lew-rose-scholarship-new-jersey-ae77389?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027) |
+| [Kelley Drye](https://www.bellavego.com/firms/kelley-drye?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027) | 2026 2L Summer Associate Lew Rose Scholarship - New York | See posting | 2L | 2026-12-21 | [Apply](https://www.bellavego.com/jobs/kelley-drye-2026-2l-summer-associate-lew-rose-scholarship-new-york-2309ea6?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027) |
+| [Kelley Drye](https://www.bellavego.com/firms/kelley-drye?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027) | 3L Candidates | See posting | 3L | 2026-12-21 | [Apply](https://www.bellavego.com/jobs/kelley-drye-3l-candidates-2825d08?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027) |
 | [Fragomen](https://www.bellavego.com/firms/fragomen?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027) | Summer Law Clerk | US-Phoenix | Intern | 2026-12-18 | [Apply](https://www.bellavego.com/jobs/fragomen-summer-law-clerk-a9c0fc0?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027) |
 | [Fragomen](https://www.bellavego.com/firms/fragomen?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027) | Summer Associate | US-Los Angeles | Intern | 2026-12-18 | [Apply](https://www.bellavego.com/jobs/fragomen-summer-associate-1f4d511?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027) |
 | [Fragomen](https://www.bellavego.com/firms/fragomen?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027) | Summer Associate | US-Phoenix | Intern | 2026-12-18 | [Apply](https://www.bellavego.com/jobs/fragomen-summer-associate-109d612?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027) |
@@ -380,7 +380,7 @@ Dates are the ones employers state in their own postings; most state none. [All 
 
 ## How this list works
 
-- Sources: each employer's own applicant tracking system (Workday, Greenhouse, Lever, Oracle, iCIMS and others), checked three times a day.
+- Sources: each employer's own applicant tracking system (Workday, Greenhouse, Lever, Oracle, iCIMS and others), checked once a day.
 - Class year and experience come from the posting text itself ("2028 Summer Analyst", "0-2 years", "JD required").
 - Closed postings drop off on the next refresh.
 
