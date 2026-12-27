@@ -494,6 +494,7 @@ Membership adds the newest roles and up to two emails a day with roles that fit 
 - [Paralegal and Legal Jobs That Don't Require a JD](../../../paralegal-jobs-no-jd)
 - [Summer 2027 Finance Internships and Law Internships](../../../summer-2027-internships-finance-law)
 - [Entry-Level Legal Jobs](../../../entry-level-legal-jobs)
+- [Summer 2027 Legal Internships](../../../summer-2027-legal-internships)
 - [Law Firm Attorney Jobs](../../../law-firm-attorney-jobs)
 - [Florida Legal Jobs](../../../florida-legal-jobs)
 - [Compliance, Privacy and Risk Jobs](../../../compliance-risk-jobs)
@@ -502,7 +503,6 @@ Membership adds the newest roles and up to two emails a day with roles that fit 
 - [Texas Law Jobs](../../../texas-law-jobs)
 - [Washington DC Law Jobs](../../../dc-law-jobs)
 - [In-House Legal and General Counsel Jobs](../../../in-house-legal-jobs)
-- [Chicago Law Jobs](../../../chicago-law-jobs)
 - [All lists](https://github.com/bellavego?tab=repositories)
 
 ---
