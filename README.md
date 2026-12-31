@@ -4,6 +4,8 @@
 
 **460 jobs free to open, no account needed.** Click a title, then Apply on its page opens the original posting (it asks for your email the first time). Updated December 30, 2026, once a day. [Search and filter](https://www.bellavego.com/internships/2l-summer-associate?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027&utm_content=law-summer-associate-2027.top-search).
 
+**Get the ones that fit you by email, free.** [Make a free account](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027&utm_content=law-summer-associate-2027.top-account) with Google and say what you want: the work, the city, your class year. We email you new jobs that fit, and you can open every job here up to 3 days early. No card.
+
 Jump to: [More closing dates](#more-closing-dates) · [Summer 2027 (250)](#summer-2027-250) · [Summer 2028 (132)](#summer-2028-132) · [3L and graduates (8)](#3l-and-graduates-8) · [Year not stated in the title (70)](#year-not-stated-in-the-title-70) · [New in the last 3 days (2)](#new-in-the-last-3-days-2)
 
 **Closing in the next 7 days (12 jobs)**
@@ -23,7 +25,7 @@ Jump to: [More closing dates](#more-closing-dates) · [Summer 2027 (250)](#summe
 - [Summer 2027 Criminal Division Legal Intern](https://www.bellavego.com/jobs/san-diego-city-attorney-summer-2027-criminal-division-legal-intern-1c01095?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027&utm_content=law-summer-associate-2027.top-free) · San Diego City Attorney · San Diego, CA · posted Dec 26
 - [Summer Legal Internship](https://www.bellavego.com/jobs/federal-defender-program-northern-distri-summer-legal-internship-6685fd6?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027&utm_content=law-summer-associate-2027.top-free) · Federal Defender Program, Northern District of Illinois · Chicago, IL · posted Dec 26
 
-**Members can open 2 newer jobs now** (summer 2027: 1; year not stated in the title: 1), up to 3 days before they are free here: [see today's roles](https://www.bellavego.com/internships/2l-summer-associate?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027&utm_content=law-summer-associate-2027.top-new) or [the titles below](#new-in-the-last-3-days-2). 7-day trial, card needed, then $17 a month.
+**A free account opens 2 newer jobs now** (summer 2027: 1; year not stated in the title: 1), up to 3 days before they are free here: [see today's roles](https://www.bellavego.com/internships/2l-summer-associate?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027&utm_content=law-summer-associate-2027.top-new) or [the titles below](#new-in-the-last-3-days-2). Sign in with Google, no card.
 
 **511 open postings from 172 employers on our board** (462 different jobs; some are posted once per office).
 
@@ -303,7 +305,7 @@ Dates are the ones employers state in their own postings; most state none. Later
 | [Spencer Fane](https://www.bellavego.com/firms/spencer-fane/1l-summer?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027&utm_content=law-summer-associate-2027.firm) | [2027 1L Summer Associate - Tulsa](https://www.bellavego.com/jobs/spencer-fane-2027-1l-summer-associate-tulsa-fffd37f?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027&utm_content=law-summer-associate-2027.role) | Tulsa, OK | 1L |  | Jul 31 | [Apply](https://www.bellavego.com/jobs/spencer-fane-2027-1l-summer-associate-tulsa-fffd37f?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027&utm_content=law-summer-associate-2027.apply) |
 | [Heyl Royster](https://www.bellavego.com/firms/heyl-royster?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027&utm_content=law-summer-associate-2027.firm) | [Summer Associate Program 2027 for Champaign office](https://www.bellavego.com/jobs/heyl-royster-summer-associate-program-2027-for-champaign-office-727bed3?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027&utm_content=law-summer-associate-2027.role) | Champaign, IL | 2L | $78K | Jun 23 | [Apply](https://www.bellavego.com/jobs/heyl-royster-summer-associate-program-2027-for-champaign-office-727bed3?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027&utm_content=law-summer-associate-2027.apply) |
 
-**1 newer job in this section** opens to everyone within 3 days. Members can apply now: [see it](#new-in-the-last-3-days-2).
+**1 newer job in this section** opens to everyone within 3 days. With a free account you can apply now: [see it](#new-in-the-last-3-days-2).
 
 ## Summer 2028 (132)
 
@@ -474,12 +476,12 @@ Dates are the ones employers state in their own postings; most state none. Later
 
 ## New in the last 3 days (2)
 
-These are the newest roles on our board. Each opens to everyone on the date in its row. Members see the employer and the link to apply now. **Free trial** in a row starts with that role: 7 days, card needed, then $17 a month. Cancel before day 7 and you pay nothing.
+These are the newest roles on our board. Each opens to everyone on the date in its row. Members see the employer and the link to apply now. **See it free** in a row opens that role: sign in with Google, no card.
 
 | Role | Location | Level | Link |
 |---|---|---|---|
-| 1L 2027 Summer Associate | Jacksonville, FL | 1L | [Opens Jan 1](https://www.bellavego.com/internships/1l-summer?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027&utm_content=law-summer-associate-2027.locked) · [Free trial](https://www.bellavego.com/sign-up?role=170f6c5&utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027&utm_content=law-summer-associate-2027.locked-trial) |
-| Summer Law Clerk | Milton, MA | Internship | [Opens Jan 1](https://www.bellavego.com/law/law-student-programs?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027&utm_content=law-summer-associate-2027.locked) · [Free trial](https://www.bellavego.com/sign-up?role=e525365&utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027&utm_content=law-summer-associate-2027.locked-trial) |
+| 1L 2027 Summer Associate | Jacksonville, FL | 1L | [Opens Jan 1](https://www.bellavego.com/internships/1l-summer?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027&utm_content=law-summer-associate-2027.locked) · [See it free](https://www.bellavego.com/sign-up?role=170f6c5&utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027&utm_content=law-summer-associate-2027.locked-trial) |
+| Summer Law Clerk | Milton, MA | Internship | [Opens Jan 1](https://www.bellavego.com/law/law-student-programs?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027&utm_content=law-summer-associate-2027.locked) · [See it free](https://www.bellavego.com/sign-up?role=e525365&utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027&utm_content=law-summer-associate-2027.locked-trial) |
 
 ## How to read this list
 
@@ -494,7 +496,7 @@ These are the newest roles on our board. Each opens to everyone on the date in i
 - [Recruiting calendar](https://www.bellavego.com/recruiting-calendar?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027&utm_content=law-summer-associate-2027.calendar) for Google, Apple or Outlook.
 - [Who is hiring in finance and law right now](https://www.bellavego.com/answers?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027&utm_content=law-summer-associate-2027.answers).
 
-Membership adds the newest roles, 3 days before they are free here, and up to two emails a day with roles that fit you. [See today's roles](https://www.bellavego.com/internships/2l-summer-associate?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027&utm_content=law-summer-associate-2027.trial). 7-day trial, card needed, then $17 a month; cancel before day 7 and you pay nothing.
+Membership adds the newest roles, 3 days before they are free here, and up to two emails a day with roles that fit you. [See today's roles](https://www.bellavego.com/internships/2l-summer-associate?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027&utm_content=law-summer-associate-2027.trial). Free with a Google account, no card.
 
 ## Related lists
 
@@ -503,13 +505,13 @@ Membership adds the newest roles, 3 days before they are free here, and up to tw
 - [Entry-Level Legal Jobs](../../../entry-level-legal-jobs)
 - [Summer 2027 Legal Internships](../../../summer-2027-legal-internships)
 - [1L Summer Associate Programs and 1L Internships, Summer 2027](../../../1l-summer-associate-2027)
+- [Summer 2027 Legal Internships in California](../../../summer-2027-legal-internships-california)
 - [Law Firm Attorney Jobs](../../../law-firm-attorney-jobs)
 - [Florida Legal Jobs](../../../florida-legal-jobs)
 - [Compliance, Privacy and Risk Jobs](../../../compliance-risk-jobs)
 - [New York Law Jobs](../../../nyc-law-jobs)
 - [California Law Jobs](../../../california-law-jobs)
 - [Texas Law Jobs](../../../texas-law-jobs)
-- [Washington DC Law Jobs](../../../dc-law-jobs)
 - [All lists](https://github.com/bellavego?tab=repositories)
 
 ---
