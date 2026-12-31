@@ -2,11 +2,9 @@
 
 1L and 2L summer associate programs, legal internships and law student jobs, from law firms' and legal employers' own career sites. Summer 2027 comes first, then summer 2028, which is the 2L summer for current 1Ls.
 
-**463 jobs free to open, no account needed.** Click a title, then Apply on its page opens the original posting (it asks for your email the first time). Updated December 31, 2026, once a day. [Search and filter](https://www.bellavego.com/internships/2l-summer-associate?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027&utm_content=law-summer-associate-2027.top-search).
+**463 jobs free to read in full.** Updated December 31, 2026, once a day, from employers' and recruiters' own career sites. Click a title, then Apply on its page opens the original posting (with a free account: one click with Google, no card). [Search and filter](https://www.bellavego.com/internships/2l-summer-associate?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027&utm_content=law-summer-associate-2027.top-search).
 
-**Get the ones that fit you by email, free.** [Make a free account](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027&utm_content=law-summer-associate-2027.top-account) with Google and say what you want: the work, the city, your class year. We email you new jobs that fit, and you can open every job here up to 3 days early. No card.
-
-Jump to: [More closing dates](#more-closing-dates) · [Summer 2027 (249)](#summer-2027-249) · [Summer 2028 (132)](#summer-2028-132) · [3L and graduates (8)](#3l-and-graduates-8) · [Year not stated in the title (74)](#year-not-stated-in-the-title-74) · [New in the last 3 days (2)](#new-in-the-last-3-days-2)
+**A free account gets new roles during their first 3 days, plus an email of roles that fit you:** [sign up with Google](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027&utm_content=law-summer-associate-2027.top-account). 2 on this list are that new today: [see the titles](#new-in-the-last-3-days-2).
 
 **Closing in the next 7 days (16 jobs)**
 
@@ -17,6 +15,8 @@ Jump to: [More closing dates](#more-closing-dates) · [Summer 2027 (249)](#summe
 - **Jan 4** · [Legal Intern, Privacy](https://www.bellavego.com/jobs/airbnb-legal-intern-privacy-640b57e?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027&utm_content=law-summer-associate-2027.top-closing) · Airbnb · Remote · [2 more at Airbnb](https://www.bellavego.com/firms/airbnb?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027&utm_content=law-summer-associate-2027.closing-more)
 - [More closing dates](#more-closing-dates)
 
+Jump to: [Summer 2027 (249)](#summer-2027-249) · [Summer 2028 (132)](#summer-2028-132) · [3L and graduates (8)](#3l-and-graduates-8) · [Year not stated in the title (74)](#year-not-stated-in-the-title-74) · [New in the last 3 days (2)](#new-in-the-last-3-days-2)
+
 **Newest free jobs**
 
 - [2027 Summer Law Clerk at Public Law Center](https://www.bellavego.com/jobs/public-law-center-2027-summer-law-clerk-at-public-law-center-b1917c9?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027&utm_content=law-summer-associate-2027.top-free) · Public Law Center · Santa Ana, CA · posted Dec 27
@@ -25,15 +25,13 @@ Jump to: [More closing dates](#more-closing-dates) · [Summer 2027 (249)](#summe
 - [Summer 2027 Criminal Division Legal Intern](https://www.bellavego.com/jobs/san-diego-city-attorney-summer-2027-criminal-division-legal-intern-1c01095?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027&utm_content=law-summer-associate-2027.top-free) · San Diego City Attorney · San Diego, CA · posted Dec 26
 - [Summer Legal Internship](https://www.bellavego.com/jobs/federal-defender-program-northern-distri-summer-legal-internship-6685fd6?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027&utm_content=law-summer-associate-2027.top-free) · Federal Defender Program, Northern District of Illinois · Chicago, IL · posted Dec 26
 
-**A free account opens 2 newer jobs now** (summer 2027: 1; year not stated in the title: 1), up to 3 days before they are free here: [see today's roles](https://www.bellavego.com/internships/2l-summer-associate?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027&utm_content=law-summer-associate-2027.top-new) or [the titles below](#new-in-the-last-3-days-2). Sign in with Google, no card.
-
 **514 open postings from 172 employers on our board** (465 different jobs; some are posted once per office).
 
 **Employers with the most open roles:** Morrison Foerster (26), Greenberg Traurig (23), Baker Donelson (15), DLA Piper (14), Perkins Coie (14), ACLU (13). 161 postings state pay and 144 state a closing date.
 
 **Other lists.** Finance: [Summer 2027 internships](https://github.com/bellavego/summer-2027-internships-finance-law), [Summer 2028 internships](https://github.com/bellavego/summer-2028-finance-internships), [First jobs](https://github.com/bellavego/finance-new-grad-2027). Law: [1L summer 2027](https://github.com/bellavego/1l-summer-associate-2027), [Legal internships](https://github.com/bellavego/summer-2027-legal-internships). Real estate: [Summer 2027 internships](https://github.com/bellavego/summer-2027-real-estate-internships), [Internships and first jobs](https://github.com/bellavego/real-estate-internships-entry-level).
 
-**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/law-summer-associate-2027/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20). If this list helps, star it so you can find it again.
+**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/law-summer-associate-2027/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
 
 ## More closing dates
 
@@ -515,4 +513,4 @@ Membership adds the newest roles, 3 days before they are free here, and up to tw
 - [All lists](https://github.com/bellavego?tab=repositories)
 
 ---
-Maintained by [BellAveGo](https://www.bellavego.com?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027&utm_content=law-summer-associate-2027.footer), a job board for finance, law and real estate. Star this list to find it again. Wrong tag or a closed role? [Tell us in an issue](https://github.com/bellavego/law-summer-associate-2027/issues/new).
+Maintained by [BellAveGo](https://www.bellavego.com?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027&utm_content=law-summer-associate-2027.footer), a job board for finance, law and real estate. Wrong tag or a closed role? [Tell us in an issue](https://github.com/bellavego/law-summer-associate-2027/issues/new).
