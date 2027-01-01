@@ -2,7 +2,7 @@
 
 1L and 2L summer associate programs, legal internships and law student jobs, from law firms' and legal employers' own career sites.
 
-**463 jobs free to read.** Updated December 31, 2026, once a day from employers' and recruiters' own career sites. [Search and filter](https://www.bellavego.com/internships/2l-summer-associate?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027&utm_content=law-summer-associate-2027.top-search).
+**463 jobs free to read.** Updated December 31, 2026, once a day. [Search and filter](https://www.bellavego.com/internships/2l-summer-associate?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027&utm_content=law-summer-associate-2027.top-search).
 
 **[Get new roles that fit you by email](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027&utm_content=law-summer-associate-2027.top-account).** Free account with Google, no card. You need it to apply, and it shows the 2 newest roles here now ([titles](#new-in-the-last-3-days-2)).
 
@@ -27,15 +27,9 @@ Jump to: [Summer 2027 (249)](#summer-2027-249) · [Summer 2028 (132)](#summer-20
 
 **Closest lists:** [1L Summer Associate Programs and 1L Internships, Summer 2027](https://github.com/bellavego/1l-summer-associate-2027) · [2L Summer Associate Programs, Summer 2028](https://github.com/bellavego/2l-summer-associate-2028) · [Summer 2027 Legal Internships](https://github.com/bellavego/summer-2027-legal-internships) · [Summer 2027 Legal Internships in New York City](https://github.com/bellavego/summer-2027-legal-internships-nyc) · [Summer 2027 Legal Internships in California](https://github.com/bellavego/summer-2027-legal-internships-california)
 
-Summer 2027 comes first, then summer 2028, which is the 2L summer for current 1Ls.
-
-**514 open postings from 172 employers on our board** (465 different jobs; some are posted once per office).
-
-**Employers with the most open roles:** Morrison Foerster (26), Greenberg Traurig (23), Baker Donelson (15), DLA Piper (14), Perkins Coie (14), ACLU (13). 161 postings state pay and 139 state a closing date.
-
 **Other lists.** Finance: [Summer 2027 internships](https://github.com/bellavego/summer-2027-internships-finance-law), [Summer 2028 internships](https://github.com/bellavego/summer-2028-finance-internships), [First jobs](https://github.com/bellavego/finance-new-grad-2027). Real estate: [Summer 2027 internships](https://github.com/bellavego/summer-2027-real-estate-internships), [Internships and first jobs](https://github.com/bellavego/real-estate-internships-entry-level).
 
-**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/law-summer-associate-2027/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
+Summer 2027 comes first, then summer 2028, which is the 2L summer for current 1Ls.
 
 ## More closing dates
 
@@ -485,9 +479,17 @@ These are the newest roles on our board. Each opens to everyone on the date in i
 | 1L 2027 Summer Associate | Jacksonville, FL | 1L | [Opens Jan 1](https://www.bellavego.com/internships/1l-summer?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027&utm_content=law-summer-associate-2027.locked) · [See it free](https://www.bellavego.com/sign-up?role=170f6c5&utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027&utm_content=law-summer-associate-2027.locked-trial) |
 | Summer Law Clerk | Milton, MA | Internship | [Opens Jan 1](https://www.bellavego.com/law/law-student-programs?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027&utm_content=law-summer-associate-2027.locked) · [See it free](https://www.bellavego.com/sign-up?role=e525365&utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027&utm_content=law-summer-associate-2027.locked-trial) |
 
+## This list in numbers
+
+**514 open postings from 172 employers on our board** (465 different jobs; some are posted once per office).
+
+**Employers with the most open roles:** Morrison Foerster (26), Greenberg Traurig (23), Baker Donelson (15), DLA Piper (14), Perkins Coie (14), ACLU (13). 161 postings state pay and 139 state a closing date.
+
+**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/law-summer-associate-2027/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
+
 ## How to read this list
 
-- Sources: employers' and recruiters' own career sites, read once a day. Closed postings drop off at the next update.
+- Sources: employers' own career sites, plus the job page of the National Association for Public Defense, read once a day. Closed postings drop off at the next update.
 - Class year comes from the posting. "(est.)" means our reader found no years of experience in the posting and we estimated them from the title and duties. Check the posting: some ask for more.
 - Pay is shown only when the posting states it, as a yearly figure (internship pay is converted to a yearly rate).
 
