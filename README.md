@@ -1,8 +1,10 @@
 # Summer Associate Programs 2027 and 2028 for 1Ls and 2Ls
 
+**As of January 2, 2027, 477 1L and 2L summer associate programs, legal internships and law student jobs are open and free to read here, at 175 employers, including Morrison Foerster (26), Greenberg Traurig (23), Baker Donelson (15), DLA Piper (14) and Perkins Coie (14).** The next closing date is January 3, 2027, at ACLU of Pennsylvania.
+
 1L and 2L summer associate programs, legal internships and law student jobs, from law firms' and legal employers' own career sites.
 
-**477 jobs free to read.** Updated January 2, 2027, once a day. [Search and filter](https://www.bellavego.com/internships/2l-summer-associate?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027&utm_content=law-summer-associate-2027.top-search).
+Updated once a day. [Search and filter](https://www.bellavego.com/internships/2l-summer-associate?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027&utm_content=law-summer-associate-2027.top-search).
 
 **[Get new roles that fit you by email](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027&utm_content=law-summer-associate-2027.top-account).** Free account with Google, no card. You need it to apply, and it shows the 19 newest roles here now ([titles](#new-in-the-last-3-days-19)).
 
@@ -523,7 +525,7 @@ These are the newest roles on our board. Each opens to everyone on the date in i
 - [Recruiting calendar](https://www.bellavego.com/recruiting-calendar?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027&utm_content=law-summer-associate-2027.calendar) for Google, Apple or Outlook, with the day each employer opened.
 - [Who is hiring in finance and law right now](https://www.bellavego.com/answers?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027&utm_content=law-summer-associate-2027.answers).
 
-Membership adds the newest roles, 3 days before they are free here, and up to two emails a day with roles that fit you. [See today's roles](https://www.bellavego.com/internships/2l-summer-associate?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027&utm_content=law-summer-associate-2027.trial). Free with a Google account, no card.
+A free account adds the newest roles, 3 days before they are free here, and up to two emails a day with roles that fit you. [See today's roles](https://www.bellavego.com/internships/2l-summer-associate?utm_source=github&utm_medium=list&utm_campaign=law-summer-associate-2027&utm_content=law-summer-associate-2027.trial). Free with a Google account, no card.
 
 ## Related lists
 
